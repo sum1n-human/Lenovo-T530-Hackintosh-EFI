@@ -156,3 +156,4 @@ Below are standard configurations demonstrating functional macOS operating platf
 * [@Mieze](https://github.com/Mieze) for contributing intel Ethernet driver.
 * [@Lenovo](https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-t-series-laptops/thinkpad-t530/downloads/driver-list)
  for  providing BIOS image file.
+. [@n4ru](https://github.com/n4ru), for providing patch bios file.
