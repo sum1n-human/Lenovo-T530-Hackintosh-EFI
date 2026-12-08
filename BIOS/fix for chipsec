@@ -1,0 +1,19 @@
+
+Clone the upstream repository to a separate directory so your working tree stays untouched:
+
+git clone --depth 1 https://github.com/chipsec/chipsec.git /tmp/chipsec-upstream
+
+diff -u /root/Downloads/BIOS/lenovo-t530/chipsec-1.13.20/drivers/linux/chipsec_km.c /tmp/chipsec-upstream/drivers/linux/chipsec_km.c > /tmp/chipsec_km.diff
+
+grep -n "rdmsr_on_cpu\|wrmsr_on_cpu\|rdmsr_on_cpus\|wrmsr_on_cpus" /tmp/chipsec-upstream/drivers/linux/chipsec_km.c
+
+diffstat /tmp/chipsec_km.diff 2>/dev/null || grep -c '^[+-][^+-]' /tmp/chipsec_km.diff
+
+cp /root/Downloads/BIOS/lenovo-t530/chipsec-1.13.20/drivers/linux/chipsec_km.c /root/chipsec_km.c.bak
+
+cp /tmp/chipsec-upstream/drivers/linux/chipsec_km.c /root/Downloads/BIOS/lenovo-t530/chipsec-1.13.20/drivers/linux/chipsec_km.c
+
+cd /root/Downloads/BIOS/lenovo-t530/chipsec-1.13.20
+python3 setup.py build
+
+python setup.py build_ext -i
