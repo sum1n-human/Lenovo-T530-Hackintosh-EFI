@@ -146,6 +146,8 @@ Below are standard configurations demonstrating functional macOS operating platf
 
 [![Watch the video](https://img.youtube.com/vi/YbKNFxOWLrc/maxresdefault.jpg)](https://youtu.be/YbKNFxOWLrc)
 
+[Watch the video on YouTube](https://youtu.be/YbKNFxOWLrc).
+
 ---
 
 ## 🤝 Credits
