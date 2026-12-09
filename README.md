@@ -81,7 +81,7 @@ BIOS  Settings<img width="3450" height="1957" alt="20261105_075520" src="https:/
 
 1. **Generate Unique SMBIOS:** Run [GenSMBIOS](https://github.com) to initialize a unique `SerialNumber`, `BoardSerial`, and `SmUUID` string map inside your target `config.plist`.
 2. **Deploy EFI Structure:** Format a vanilla macOS Sequoia or Tahoe recovery/install media drive. Copy the repository's `EFI` directory directly into the designated FAT32 EFI partition structure.
-3. **Reset NVRAM:** Target the USB drive via your ThinkPad's boot menu (`F12`), boot your computer at the OpenCore boot picker, press **Spacebar** to show auxiliary entries then select **Reset NVRAM** and after the system restarts, select your primary boot drive to start macOS.
+3. **Reset NVRAM:** Target the EFI partition where OC efi folder placed via your ThinkPad's boot menu (`F12`), boot your computer at the OpenCore boot picker, press **Spacebar** to show auxiliary entries then select **Reset NVRAM** and after the system restarts, select your primary boot drive to start macOS.
 4. **Boot and Install:** Initialize your drive utility framework, and complete the standard macOS installation process.
 5. **Deploy OCLP Volume Patches:** Once booted onto the desktop environment, download the official release distribution of [OpenCore Legacy Patcher](https://github.com). Launch the utility and select **Start Root Patching** to deploy the required legacy graphics configuration payloads.
 
