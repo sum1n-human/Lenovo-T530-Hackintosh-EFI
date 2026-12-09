@@ -142,6 +142,9 @@ Below are standard configurations demonstrating functional macOS operating platf
 
 [Watch the video on YouTube](https://youtu.be/SLbelno_LfA)
 
+# ThinkPad T530 BIOS Security Research — Debian Lab Assessment and Mitigations
+
+[![Watch the video](https://img.youtube.com/vi/YbKNFxOWLrc/maxresdefault.jpg)](https://youtu.be/YbKNFxOWLrc)
 
 ---
 
